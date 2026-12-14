@@ -3,7 +3,7 @@
 ▶ Click here to play Car Soccer
 (https://ilovemaxibon.github.io/Car-Soccer/)
 
-🎮 Controls/RECCOMENDED BINDS (CHANGEABLE IN GAME SETTINGS!)
+🎮 Controls/RECOMENDED BINDS (CHANGEABLE IN GAME SETTINGS!)
 CONTROLLER SUPPORTED AS WELL AS KBM
 • Drive / Steer: W A S D
 • Boost : J
